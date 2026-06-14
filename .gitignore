@@ -1,0 +1,12 @@
+# 제조사 Windows 소프트웨어 (대용량 바이너리, 재배포 제외)
+*.zip
+sw_extract/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
